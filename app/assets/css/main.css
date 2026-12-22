@@ -1,1 +1,33 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-gun-powder-50: #fafafa;
+  --color-gun-powder-100: #f3f3f6;
+  --color-gun-powder-200: #e3e2e9;
+  --color-gun-powder-300: #d2d1db;
+  --color-gun-powder-400: #9d9bb0;
+  --color-gun-powder-500: #6d6b80;
+  --color-gun-powder-600: #4e4c61;
+  --color-gun-powder-700: #444255;
+  --color-gun-powder-800: #26252c;
+  --color-gun-powder-900: #17161d;
+  --color-gun-powder-950: #08080c;
+
+  --color-martinique-50: #f4f5fa;
+  --color-martinique-100: #e6e8f3;
+  --color-martinique-200: #d2d7eb;
+  --color-martinique-300: #b4bcdc;
+  --color-martinique-400: #909bca;
+  --color-martinique-500: #757ebc;
+  --color-martinique-600: #6266ae;
+  --color-martinique-700: #57579e;
+  --color-martinique-800: #4c4b82;
+  --color-martinique-900: #39395e;
+  --color-martinique-950: #2b2a41;
+
+  --font-sans: 'DM Sans', 'sans-serif';
+}

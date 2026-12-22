@@ -15,6 +15,8 @@
   <p align="center">
     Project and task management application with collaborative features.
     <br />
+        <a href="https://github.com/alexS317/kanbango-backend"><strong>Backend repository</strong></a>
+    <br />
   </p>
 </div>
 
@@ -92,8 +94,6 @@ Make sure you have the following installed:
 
 ## Usage
 
-
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ROADMAP -->
@@ -126,7 +126,6 @@ Make sure you have the following installed:
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-
 
 <!-- Shields.io badges. You can a comprehensive list with many more badges at: https://github.com/inttter/md-badges -->
 
