@@ -4,7 +4,7 @@ export const useUser = () => {
   const { $api } = useNuxtApp();
 
   const getCurrentUser = async () => {
-    const user = await $api<{ data: UserResponse }>('/user');
+    const user = await $api<{ data: UserResponse }>('/user', { method: 'GET' });
 
     return user;
   };
