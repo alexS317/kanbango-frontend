@@ -18,8 +18,8 @@ const handleError = () => clearError({ redirect: '/' });
 </script>
 
 <template>
-  <div>
-    <h2>{{ error?.status }}</h2>
-    <button @click="handleError">Clear errors</button>
-  </div>
+  <UContainer class="flex min-h-screen flex-col items-center justify-center gap-2">
+    <h2 class="text-xl">{{ error?.status }} - {{ error?.statusText }}</h2>
+    <UButton class="cursor-pointer" @click="handleError">Back to homepage</UButton>
+  </UContainer>
 </template>

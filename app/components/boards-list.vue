@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from '@nuxt/ui';
+import type { BoardResponse } from '~/schemas/board';
 
-const props = defineProps<{ heading: string; boards: { title: string; link: string }[] }>();
+const props = defineProps<{ heading: string; boards: BoardResponse[] }>();
 
 const navItems = computed<NavigationMenuItem[]>(() => [
   {
@@ -9,12 +10,12 @@ const navItems = computed<NavigationMenuItem[]>(() => [
     children: props.boards.map(board => ({
       icon: 'fluent-grid-kanban-20-filled',
       label: board.title,
-      to: board.link,
+      to: '/boards/' + board.id,
     })),
   },
 ]);
 </script>
 
 <template>
-  <UNavigationMenu orientation="vertical" :items="navItems" />
+  <UNavigationMenu :ui="{ link: 'cursor-pointer' }" orientation="vertical" :items="navItems" />
 </template>
