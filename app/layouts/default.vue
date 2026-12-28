@@ -1,6 +1,13 @@
+<script setup lang="ts">
+const logout = async () => {
+  await useAuth().logout();
+  await navigateTo('/login');
+};
+</script>
+
 <template>
   <UDashboardGroup>
-    <UDashboardSidebar collapsible>
+    <UDashboardSidebar collapsible :ui="{ root: 'w-fit' }">
       <template #header="{ collapsed }">
         <UIcon name="fluent-board-48-filled" class="text-martinique-600 size-10" />
         <h1 v-if="!collapsed" class="text-4xl font-bold">KanbanGo</h1>
@@ -34,6 +41,12 @@
           </template>
           <template #right>
             <UColorModeButton />
+            <UButton
+              icon="fluent-arrow-exit-48-filled"
+              color="neutral"
+              variant="ghost"
+              @click="logout()"
+            />
           </template>
         </UDashboardNavbar>
       </template>
