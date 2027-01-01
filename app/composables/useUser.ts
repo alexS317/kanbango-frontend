@@ -1,4 +1,4 @@
-import type { UserTaskResponse } from '~/schemas/task';
+import type { TaskResponse } from '~/schemas/task';
 import type { UserResponse } from '~/schemas/user';
 
 export const useUser = () => {
@@ -11,7 +11,7 @@ export const useUser = () => {
   };
 
   const getCurrentUserTasks = async () => {
-    const tasks = await $api<{ data: UserTaskResponse[] }>('/user/tasks', { method: 'GET' });
+    const tasks = await $api<{ data: TaskResponse[] }>('/user/tasks', { method: 'GET' });
 
     return tasks.data;
   };

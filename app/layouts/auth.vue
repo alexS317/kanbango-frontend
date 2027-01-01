@@ -5,3 +5,9 @@
     </UPageCard>
   </UContainer>
 </template>
+
+<style>
+button {
+  cursor: pointer;
+}
+</style>

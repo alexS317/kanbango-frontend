@@ -9,8 +9,8 @@ const navItems = computed<NavigationMenuItem[]>(() => [
     label: `${props.heading} (${props.boards.length})`,
     children: props.boards.map(board => ({
       icon: 'fluent-grid-kanban-20-filled',
-      label: board.title,
-      to: '/boards/' + board.id,
+      label: board.title ?? 'Untitled',
+      to: `/boards/${board.id}`,
     })),
   },
 ]);
